@@ -1,0 +1,5 @@
+{
+  "name": "Fluid Transit Navigator",
+  "description": "A premium, editorial-style urban transit guide with real-time route tracking and smart planning.",
+  "requestFramePermissions": ["geolocation"]
+}
